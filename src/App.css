@@ -1,7 +1,17 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #fcfae5;
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.55)
+  ),
+  url("https://images.unsplash.com/photo-1540747913346-19e32dc3e97e");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 .navbar {
