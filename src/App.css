@@ -352,4 +352,100 @@ body {
   .history-table td:last-child {
     border-bottom: 0;
   }
+  /* IPL PREMIUM DESIGN */
+
+/* Navigation bar */
+.navbar {
+  background: linear-gradient(90deg, #101c3a, #174ea6);
+  padding: 20px 32px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.navbar h2 {
+  color: #f5b82e;
+  font-weight: bold;
+}
+
+.navbar-links a {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #f5b82e;
+}
+
+/* Main headings */
+h1 {
+  color: white;
+  text-align: center;
+  text-shadow: 2px 3px 8px #000;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+/* Match cards */
+.match-card {
+  background: rgba(255,255,255,0.96);
+  border: 2px solid #f5b82e;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.match-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+}
+
+.match-card h2 {
+  color: #174ea6;
+}
+
+/* Booking form and details */
+.booking-form,
+.booking-details {
+  background: rgba(255,255,255,0.97);
+  border: 2px solid #f5b82e;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.booking-details h3 {
+  color: #174ea6;
+}
+
+/* Buttons */
+.match-card button,
+.booking-form button {
+  background: linear-gradient(90deg, #174ea6, #101c3a);
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.match-card button:hover,
+.booking-form button:hover {
+  background: #f5b82e;
+  color: #101c3a;
+  transform: scale(1.03);
+}
+
+/* Booking inputs */
+.booking-form input,
+.booking-form select {
+  border-radius: 8px;
+  border: 1px solid #b8c7df;
+}
+
+/* History table */
+.history-table th {
+  background: #174ea6;
+}
+
+.history-table tbody tr:hover {
+  background: #eaf2ff;
+}
 }
